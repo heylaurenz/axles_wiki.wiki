@@ -1,6 +1,6 @@
 ## AXLES: Gaze Tracking and Gesture Recognition for Autonomous Vehicles 
 
-<img src="https://github.com/heylaurenz/axles_wiki/tree/master/resources/imgs/logo.jpg" width="400"> <img src="https://github.com/heylaurenz/axles_wiki/tree/master/resources/imgs/bmw.png" width="160">
+<img src="https://github.com/heylaurenz/axles_wiki/blob/master/resources/imgs/logo.jpg" width="400"> <img src="https://github.com/heylaurenz/axles_wiki/tree/master/resources/imgs/bmw.png" width="160">
 
 ## Intro: Buttons are _primitive_
 
