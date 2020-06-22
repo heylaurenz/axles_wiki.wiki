@@ -1,0 +1,3 @@
+| Aditya "Diddy" Khandelwal  | Emma Alderton | Hugo Gonzalez | Lauren Zhu | Shai Limonchik
+| ------------- | ------------- | ------------- | ------------- | ------------- | 
+| ![](https://github.com/cs210/AXLES/blob/master/resources/imgs/diddy-low-res.png) | ![](https://github.com/cs210/AXLES/blob/master/resources/imgs/emma-low-res.png)  | ![](https://github.com/cs210/AXLES/blob/master/resources/imgs/hugo-low-res.png)| ![](https://github.com/cs210/AXLES/blob/master/resources/imgs/lauren-low-res.png)| ![](https://github.com/cs210/AXLES/blob/master/resources/imgs/shai-low-res.png)|
