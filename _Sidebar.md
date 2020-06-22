@@ -1,20 +1,20 @@
 **Wiki**
-  * [Home](https://github.com/cs210/AXLES/wiki)
-  * [Team](https://github.com/cs210/AXLES/wiki/The-Team)
+  * [Home](https://github.com/heylaurenz/axles_wiki/wiki)
+  * [Team](https://github.com/heylaurenz/axles_wiki/wiki/The-Team)
 
 **Documentation**
-  * [Intro](https://github.com/cs210/AXLES/wiki#intro-buttons-are-primitive)
-  * [Use Case](https://github.com/cs210/AXLES/wiki#project-use-case)
-  * [Technological Components](https://github.com/cs210/AXLES/wiki#components-pre-pandemic)
-    * [Gaze Tracking](https://github.com/cs210/AXLES/wiki#1-gaze-tracking)
-    * [Gesture Recognition](https://github.com/cs210/AXLES/wiki#2-micro-gesture-recognition)
-    * [Android Application](https://github.com/cs210/AXLES/wiki#3-the-android-application)
-    * [MQTT Android Integration](https://github.com/cs210/AXLES/wiki#4-integration-into-android)
+  * [Intro](https://github.com/heylaurenz/axles_wiki/wiki#intro-buttons-are-primitive)
+  * [Use Case](https://github.com/heylaurenz/axles_wiki/wiki#project-use-case)
+  * [Technological Components](https://github.com/heylaurenz/axles_wiki/wiki#components-pre-pandemic)
+    * [Gaze Tracking](https://github.com/heylaurenz/axles_wiki/wiki#1-gaze-tracking)
+    * [Gesture Recognition](https://github.com/heylaurenz/axles_wiki/wiki#2-micro-gesture-recognition)
+    * [Android Application](https://github.com/heylaurenz/axles_wiki/wiki#3-the-android-application)
+    * [MQTT Android Integration](https://github.com/heylaurenz/axles_wiki/wiki#4-integration-into-android)
 
 **Benchmarking**
-  * [Need-finding](https://github.com/cs210/AXLES/wiki/Need-Finding)
-  * [Gaze Tracking](https://github.com/cs210/AXLES/wiki/Gaze-Tracking)
-  * [Gesture Recognition](https://github.com/cs210/AXLES/wiki/Gesture-Recognition)
+  * [Need-finding](https://github.com/heylaurenz/axles_wiki/wiki/Need-Finding)
+  * [Gaze Tracking](https://github.com/heylaurenz/axles_wiki/wiki/Gaze-Tracking)
+  * [Gesture Recognition](https://github.com/heylaurenz/axles_wiki/wiki/Gesture-Recognition)
 
 
 **CS 210**
